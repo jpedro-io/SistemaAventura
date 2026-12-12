@@ -1,0 +1,5 @@
+*.jar linguist-generated=true
+*.exe linguist-generated=true
+*.dll linguist-generated=true
+runtime/* linguist-generated=true
+target/* linguist-generated=true
