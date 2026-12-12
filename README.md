@@ -1,6 +1,6 @@
 # Sistema de Árvore de Aventura - Grupo C
 
-Aplicação JavaFX desktop para organização hierárquica de elementos de um jogo de aventura (mundo, fase, área, sala, desafio). Implementa 10 operações sobre uma árvore de dados com interface gráfica profissional.
+Aplicação JavaFX desktop para organização hierárquica de elementos de um jogo de aventura (mundo, fase, área, sala, desafio). Implementa 10 operações sobre uma árvore de dados com interface gráfica profissional. Projeto desenvolvido para avaliação da nota de trabalho da disciplina de Estruturas de Dados do curso de Sistemas de Informação do Instituto Federal da Bahia - Campus Vitória da Conquista.
 
 ## Tecnologias
 
