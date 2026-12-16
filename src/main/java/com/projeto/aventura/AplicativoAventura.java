@@ -225,12 +225,13 @@ public class AplicativoAventura extends Application {
     private void handleAlterar() {
         String nomeAntigo = txtNome.getText().trim();
         if (nomeAntigo.isEmpty()) { showErro("Erro", "Informe o nome do elemento a alterar."); return; }
-        String novoNome = cmbTipo.getValue();
-        String novoTipo = txtDescricao.getText().trim();
-        String novaDesc = txtPaiNome.getText().trim();
+        String novoNome = txtPaiNome.getText().trim();
+        String novoTipo = cmbTipo.getValue();
+        String novaDesc = txtDescricao.getText().trim();
 
-        if (tree.alterarElemento(nomeAntigo, novoNome, novoTipo, novaDesc)) {
-            appendResultado("Elemento '" + nomeAntigo + "' alterado para '" + novoNome + "'");
+        if (tree.alterarElemento(nomeAntigo, novoNome.isEmpty() ? null : novoNome, novoTipo, novaDesc.isEmpty() ? null : novaDesc)) {
+            String novoNomeFinal = novoNome.isEmpty() ? nomeAntigo : novoNome;
+            appendResultado("Elemento '" + nomeAntigo + "' alterado para '" + novoNomeFinal + "'");
         } else {
             showErro("Erro", "Elemento '" + nomeAntigo + "' nao encontrado.");
         }

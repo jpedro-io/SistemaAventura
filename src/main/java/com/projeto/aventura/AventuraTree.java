@@ -110,19 +110,12 @@ public class AventuraTree {
         int maxProfundidade = profundidadeAtual;
         for (TreeNode filho : node.getFilhos()) {
             TreeNode profundo = getElementoMaisProfundoRec(filho, profundidadeAtual + 1);
-            if (profundo != null && getProfundidadeRec(filho, profundidadeAtual + 1) > maxProfundidade) {
-                maxProfundidade = getProfundidadeRec(filho, profundidadeAtual + 1);
+            if (profundo != null && profundo.getProfundidade() > maxProfundidade) {
+                maxProfundidade = profundo.getProfundidade();
                 maisProfundo = profundo;
             }
         }
         return maisProfundo;
-    }
-
-    private int getProfundidadeRec(TreeNode node, int base) {
-        int depth = base;
-        TreeNode pai = node.getPai();
-        while (pai != null) { depth++; pai = pai.getPai(); }
-        return depth;
     }
 
     public String exibirArvore() {
